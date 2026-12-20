@@ -120,6 +120,6 @@ For agents, follow [AGENTS.md](AGENTS.md).
 
 ## License
 
-[MIT](LICENSE)
+This fork as a whole is distributed under [GPL-3.0-only](LICENSE). The upstream code retains its [MIT license](NOTICE.md).
 
 Third-party dependencies and their licenses are disclosed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

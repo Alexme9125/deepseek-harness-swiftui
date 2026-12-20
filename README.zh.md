@@ -137,6 +137,6 @@ harness 源码是 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/
 
 ## 许可证
 
-[MIT](LICENSE)
+[GPL-3.0-only](LICENSE) 适用于本分支的整体发行版本。上游代码保留[原 MIT 许可](NOTICE.md)。
 
 第三方依赖及其许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
